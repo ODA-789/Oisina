@@ -5,8 +5,22 @@
       <h1>Books</h1>
          <a href="index.html" style="padding:10px 20px; background:#007BFF; color:#fff; text-decoration:none; border-radius:5px;display:block;margin-bottom: 20px; width:200px;text-align:center;">Back</a>
 <p>On this page, I am going to be putting up books I've read, along with a synopsis and some information</p>
+      <style>
+        .books {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 20px;
+  align-items: end;
+}
+
+.books img {
+  width: 100%;
+  height: auto;
+}
+      </style>
     </head> 
 <body>
+  <div class="books">
   <img src = "wanderings-of-oisin.jpg" height = 15% width = 30% alt = "The Wanderings of Oisín">
   <img src = "lhomme-qui-lisait-des-livres.jpg" height = 15% width = 30% alt = "L'homme qui lisait des livres">
 <img src = "death-in-the-clouds.png" height = 15% width = 30% alt = "Death in the Clouds">
@@ -29,6 +43,8 @@
   <img src = "a-tale-of-two-cities.png" height = 15% width = 30% alt = "A Tale of Two Cities">
   <img src = "1984.jpg" height = 15% width = 30% alt = "1984">
    <img src = "animal-farm.jpg" height = 15% width = 30% alt = "Animal Farm">
+</div>
+ 
   
 </body>
     
